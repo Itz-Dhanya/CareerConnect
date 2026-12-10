@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register - CareerConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>CareerConnect</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <form class="form-card" id="registerForm">
+
+        <h2>Create an Account</h2>
+
+        <!-- COMMON DETAILS -->
+
+        <label for="name">Full Name</label>
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+        >
+
+        <label for="email">Email Address</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="password">Password</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            placeholder="Create a password"
+            required
+        >
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input
+            type="password"
+            id="confirmPassword"
+            name="confirmPassword"
+            minlength="8"
+            placeholder="Confirm your password"
+            required
+        >
+
+        <!-- ROLE SELECTION -->
+
+        <label for="role">Select Account Type</label>
+
+        <select id="role" name="role" required>
+            <option value="">-- Select Account Type --</option>
+            <option value="STUDENT">Student</option>
+            <option value="ADMIN">Admin</option>
+        </select>
+
+
+        <!-- STUDENT DETAILS -->
+
+        <div id="studentFields" hidden>
+
+            <h3>Student Details</h3>
+
+            <label for="department">Department of Study</label>
+            <input
+                type="text"
+                id="department"
+                name="department"
+                placeholder="e.g. Artificial Intelligence and Data Science"
+            >
+
+            <label for="studentLocation">Location</label>
+            <input
+                type="text"
+                id="studentLocation"
+                name="studentLocation"
+                placeholder="Enter your location"
+            >
+
+            <label for="studentMobile">Mobile Number</label>
+            <input
+                type="tel"
+                id="studentMobile"
+                name="studentMobile"
+                placeholder="Enter 10-digit mobile number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+            >
+
+            <label for="resume">Upload Resume (PDF)</label>
+            <input
+                type="file"
+                id="resume"
+                name="resume"
+                accept=".pdf,application/pdf"
+            >
+
+            <small>Only PDF resumes are accepted.</small>
+
+        </div>
+
+
+        <!-- ADMIN DETAILS -->
+
+        <div id="adminFields" hidden>
+
+            <h3>Admin Details</h3>
+
+            <label for="companyName">Company Name</label>
+            <input
+                type="text"
+                id="companyName"
+                name="companyName"
+                placeholder="Enter company name"
+            >
+
+            <label for="adminLocation">Location</label>
+            <input
+                type="text"
+                id="adminLocation"
+                name="adminLocation"
+                placeholder="Enter company location"
+            >
+
+            <label for="adminMobile">Mobile Number</label>
+            <input
+                type="tel"
+                id="adminMobile"
+                name="adminMobile"
+                placeholder="Enter 10-digit mobile number"
+                pattern="[0-9]{10}"
+                maxlength="10"
+            >
+
+            <label for="adminInvitationCode">
+                Admin Invitation Code
+            </label>
+
+            <input
+                type="password"
+                id="adminInvitationCode"
+                name="adminInvitationCode"
+                placeholder="Enter authorized invitation code"
+                autocomplete="off"
+            >
+
+            <small>
+                Admin registration is restricted to authorized users
+                with a valid invitation code.
+            </small>
+
+        </div>
+
+
+        <!-- REGISTER BUTTON -->
+
+        <button type="submit" class="btn">
+            Register
+        </button>
+
+        <p id="message" class="message"></p>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+
+    </form>
+
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/register.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

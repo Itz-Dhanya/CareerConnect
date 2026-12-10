@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opportunity Details - CareerConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>CareerConnect</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="opportunities.html">Opportunities</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+</header>
+
+<main class="container">
+    <div class="card">
+        <h1 id="title">Loading opportunity...</h1>
+
+        <p><strong>Company:</strong> <span id="company"></span></p>
+        <p><strong>Location:</strong> <span id="location"></span></p>
+        <p><strong>Type:</strong> <span id="type"></span></p>
+        <p><strong>Description:</strong></p>
+        <p id="description"></p>
+        <p><strong>Eligibility:</strong></p>
+        <p id="eligibility"></p>
+
+        <button id="applyButton" class="btn">Apply Now</button>
+
+        <p id="message" class="message"></p>
+    </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/opportunity-details.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

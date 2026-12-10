@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - CareerConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>CareerConnect Admin</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="opportunities.html">Opportunities</a>
+        <a href="dashboard.html">Dashboard</a>
+        <button id="logoutButton" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h1>Admin Dashboard</h1>
+    <p>Manage opportunities and student applications.</p>
+
+    <!-- Dashboard Statistics -->
+    <section class="admin-stats">
+
+        <div class="card">
+            <h3>Total Opportunities</h3>
+            <h2 id="totalOpportunities">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Applications</h3>
+            <h2 id="totalApplications">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Pending Applications</h3>
+            <h2 id="pendingApplications">0</h2>
+        </div>
+
+    </section>
+
+    <!-- Add Opportunity -->
+    <section class="card">
+
+        <h2>Add New Opportunity</h2>
+
+        <form id="opportunityForm">
+
+            <input type="text" id="title"
+                placeholder="Opportunity Title" required>
+
+            <input type="text" id="company"
+                placeholder="Company Name" required>
+
+            <input type="text" id="location"
+                placeholder="Location" required>
+
+            <label for="deadline">Application Deadline</label>
+
+            <input
+                type="date"
+                id="deadline"
+                name="deadline"
+                required
+                >
+
+            <select id="type" required>
+                <option value="">Select Type</option>
+                <option value="Internship">Internship</option>
+                <option value="Job">Job</option>
+            </select>
+
+            <textarea id="description"
+                placeholder="Opportunity Description"
+                required></textarea>
+
+            <textarea id="eligibility"
+                placeholder="Eligibility Criteria"
+                required></textarea>
+
+            <button type="submit" class="btn">
+                Add Opportunity
+            </button>
+
+            <button type="button" id="cancelEditButton"
+                class="btn" hidden>
+                Cancel Edit
+            </button>
+
+        </form>
+
+        <p id="opportunityMessage" class="message"></p>
+
+    </section>
+
+    <!-- Manage Opportunities -->
+    <section class="card">
+
+        <h2>Manage Opportunities</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Company</th>
+                        <th>Type</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody id="opportunitiesTable">
+                    <tr>
+                        <td colspan="5">Loading opportunities...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+    <!-- Manage Applications -->
+    <section class="card">
+
+        <h2>Manage Applications</h2>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Application ID</th>
+                        <th>Student</th>
+                        <th>Opportunity</th>
+                        <th>Applied Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="applicationsTable">
+                    <tr>
+                        <td colspan="6">Loading applications...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p id="applicationMessage" class="message"></p>
+
+    </section>
+
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/admin-dashboard.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>

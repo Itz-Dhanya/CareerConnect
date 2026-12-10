@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - CareerConnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>CareerConnect</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="opportunities.html">Opportunities</a>
+        <a href="dashboard.html">Dashboard</a>
+        <button id="logoutButton" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+</header>
+
+<main class="container">
+    <h1>My Dashboard</h1>
+    <p>Track the status of your applications here.</p>
+
+    <section class="card profile-card">
+
+        <h1>My Profile</h1>
+
+        <div class="profile-info">
+            <p>
+                <strong>Name:</strong>
+                <span id="profileName">Loading...</span>
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <span id="profileEmail">Loading...</span>
+            </p>
+
+            <p>
+                <strong>Account Type:</strong>
+                <span id="profileRole">Loading...</span>
+            </p>
+
+        </div>
+
+    </section>
+
+    <h2 style="margin-top: 25px;">My Applications</h2>
+
+    <div id="applicationList">
+        <p>Loading your applications...</p>
+    </div>
+
+    <p id="message" class="message"></p>
+</main>
+
+<footer>
+    <p>© 2026 CareerConnect</p>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/auth.js"></script>
+
+</body>
+</html>
